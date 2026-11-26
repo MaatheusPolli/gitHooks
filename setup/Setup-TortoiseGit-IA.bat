@@ -58,8 +58,10 @@ echo   PROXIMOS PASSOS OBRIGATORIOS
 echo ======================================================
 echo.
 echo 1. Autenticar na IA:
-echo    Digite no terminal: gemini login
-echo    (Pegue sua chave em https://aistudio.google.com/app/apikey)
+echo    Digite no terminal: gemini
+echo    Na primeira execucao, escolha "Sign in with Google" e conclua no navegador.
+echo    Alternativa: defina GEMINI_API_KEY com uma chave do Google AI Studio.
+echo    Nunca grave a chave no settings.txt.
 echo.
 echo 2. Configurar o TortoiseGit:
 echo    Acesse: Settings -^> Hook Scripts -^> Add...
