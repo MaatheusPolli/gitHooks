@@ -38,7 +38,7 @@ A automação foi construída para ser um **assistente invisível**. Se algo fal
 1.  **PowerShell 5.1+:** Linguagem principal do projeto para integração nativa com o Windows (arquivos `.ps1`).
 2.  **Node.js (LTS):** Necessário para rodar os CLIs de IA (Gemini-CLI).
 3.  **Local do projeto:** Não é necessário unidade Z:. Basta a pasta do projeto (opcionalmente, defina `GITHOOKS_HOME`).
-4.  **API Key:** Uma chave ativa do Google AI Studio (Gratuita).
+4.  **Autenticação Gemini:** na primeira execução de `gemini`, escolha **Sign in with Google**. Como alternativa, defina a variável de ambiente `GEMINI_API_KEY` com uma chave do Google AI Studio; nunca a grave em `settings.txt`.
 
 ---
 
@@ -50,7 +50,7 @@ Para facilitar a adoção pelo time, criamos dois níveis de instalação:
 Se você usa apenas a interface visual do TortoiseGit, execute:
 `<pasta-do-projeto>\gitHooks\setup\Setup-TortoiseGit-IA.bat`
 - Ele instala o Node.js e o Gemini-CLI.
-- Orienta sobre o login na IA.
+- Orienta a autenticação inicial da IA (`gemini` e **Sign in with Google**, ou `GEMINI_API_KEY`).
 - Mostra como configurar o Hook na tela do TortoiseGit.
 
 ### B. Setup Completo (Tortoise + Terminal + CI/CD)
