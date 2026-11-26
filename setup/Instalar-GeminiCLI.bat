@@ -47,15 +47,18 @@ echo.
 echo ======================================================
 echo   PASSO FINAL: CONFIGURAR CREDENCIAIS
 echo ======================================================
-echo Para que a IA funcione, voce precisa de uma API KEY:
+echo Para que a IA funcione, autentique o Gemini CLI:
 echo.
-echo 1. Acesse: https://aistudio.google.com/app/apikey (Gratuito)
-echo 2. Crie uma "API Key in new project".
-echo 3. Volte aqui no terminal e digite o comando:
+echo 1. Volte aqui no terminal e execute:
 echo.
-echo    gemini login
+echo    gemini
 echo.
-echo 4. Cole sua chave quando solicitado.
+echo 2. Na primeira execucao, escolha "Sign in with Google" e conclua
+echo    a autenticacao no navegador.
+echo.
+echo Alternativa para uso com API key: crie a chave em
+echo https://aistudio.google.com/app/apikey e defina GEMINI_API_KEY antes
+echo de executar o Gemini CLI. Nunca grave a chave no settings.txt.
 echo ======================================================
 echo.
 echo [PRONTO] Ambiente configurado. Voce ja pode usar os Hooks!
