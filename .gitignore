@@ -4,3 +4,6 @@ planejamento.md
 # Configuracao local do usuario (copie de settings.example.txt): nunca versionar
 config/settings.txt
 docs/post-linkedin.md
+
+# Rascunhos de posts do LinkedIn (não versionar)
+linkedin/
